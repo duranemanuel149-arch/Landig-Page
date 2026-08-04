@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Página de aterrizaje</title>
+	<style>
+		:root{--accent:#0066ff;--dark:#0b1320}
+		*{box-sizing:border-box;margin:0;padding:0}
+		body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;color:#122;line-height:1.5}
+		header{background:linear-gradient(90deg,rgba(0,102,255,.12),rgba(0,102,255,0));padding:20px 24px}
+		.nav{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+		.brand{font-weight:700;color:var(--dark)}
+		nav a{margin-left:18px;color:var(--dark);text-decoration:none;font-weight:600}
+		.container{max-width:1100px;margin:40px auto;padding:0 24px}
+		.hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+		.hero h1{font-size:2.1rem;margin-bottom:12px;color:var(--dark)}
+		.hero p{color:#334;opacity:.9;margin-bottom:18px}
+		.cta{display:flex;gap:12px}
+		.btn{background:var(--accent);color:#fff;padding:12px 18px;border-radius:8px;border:0;cursor:pointer;font-weight:700}
+		.btn-outline{background:transparent;border:2px solid var(--accent);color:var(--accent);padding:10px 16px;border-radius:8px}
+		.mock{background:#f6f8ff;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,.06)}
+		.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:36px}
+		.card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 6px 18px rgba(2,6,23,.04)}
+		.footer{margin-top:48px;padding:20px 0;color:#556;text-align:center}
+		@media(max-width:820px){.hero{grid-template-columns:1fr;}.nav{padding:0}}
+	</style>
+</head>
+<body>
+	<header>
+		<div class="nav">
+			<div class="brand">Mi Producto</div>
+			<nav>
+				<a href="#features">Características</a>
+				<a href="#precios">Precios</a>
+				<a href="#contacto">Contacto</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<section class="hero">
+			<div>
+				<h1>Tu solución simple para crecer online</h1>
+				<p>Landing page preparada para convertir visitantes en clientes. Diseño limpio, carga rápida y fácil personalización.</p>
+				<div class="cta">
+					<button class="btn">Empieza gratis</button>
+					<button class="btn-outline">Ver características</button>
+				</div>
+				<div class="features" id="features">
+					<div class="card">
+						<h3>Rápido</h3>
+						<p>Optimizado para velocidad y experiencia móvil.</p>
+					</div>
+					<div class="card">
+						<h3>Fácil</h3>
+						<p>Edítalo con tu editor preferido y despliega en minutos.</p>
+					</div>
+					<div class="card">
+						<h3>Convierte</h3>
+						<p>Secciones orientadas a la conversión y llamadas a la acción claras.</p>
+					</div>
+				</div>
+			</div>
+			<aside class="mock">
+				<div style="height:220px;display:flex;align-items:center;justify-content:center;color:#446">Imagen / Mockup</div>
+			</aside>
+		</section>
+
+		<section style="margin-top:40px" id="precios">
+			<h2>Planes</h2>
+			<div class="features" style="margin-top:12px">
+				<div class="card">
+					<h3>Gratis</h3>
+					<p>Ideal para probar. 1 landing page, soporte comunitario.</p>
+				</div>
+				<div class="card">
+					<h3>Pro</h3>
+					<p>Todo lo necesario para crecer: analíticas y soporte prioritario.</p>
+				</div>
+				<div class="card">
+					<h3>Empresa</h3>
+					<p>Soluciones a medida, integraciones y SLA dedicado.</p>
+				</div>
+			</div>
+		</section>
+
+		<section style="margin-top:40px" id="contacto">
+			<h2>Contacto</h2>
+			<p>¿Preguntas? Escríbenos a <a href="mailto:hola@ejemplo.com">hola@ejemplo.com</a></p>
+		</section>
+
+		<footer class="footer">
+			© 2026 Mi Producto — Hecho con atención
+		</footer>
+	</main>
+</body>
+</html>
